@@ -2,6 +2,8 @@
 title: Resources
 nav_order: 5
 layout: default
+nav_exclude: true
+search_exclude: true
 ---
 
 # Skill Development
