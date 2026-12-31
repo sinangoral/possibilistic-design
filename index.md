@@ -29,11 +29,11 @@ nav_order: 1
     overflow: hidden;
     filter: url(#goo);
     border-bottom: 1px solid #eeebee;
-    margin: 0 -2rem 1.75rem -2rem;
+    margin: 0 -2rem 2rem -2rem;
   }
   @media (max-width: 50rem) {
     .bubble-banner {
-      margin: 0 -1rem 1.25rem -1rem;
+      margin: 0 -1rem 1.5rem -1rem;
     }
   }
 </style>
@@ -251,14 +251,10 @@ nav_order: 1
 <span class='particle'></span>
 </div>
 
-# About
-
----
-
 **Possibilistic Design** (`48-734`) was an interdisciplinary seminar offered through Carnegie Mellon University’s [IDeATe ↗](https://ideate.cmu.edu/index.html){: target="_blank"} program from 2020 to 2024, taught by [Sinan Goral ↗](https://www.sinangoral.com/){: target="_blank"}.
 
 Rooted in speculative inquiry and hands-on experimentation, the course invited students to look beyond conventional utility and ask how design might provoke, question, and reimagine everyday experience. Across physical computing, sensory media, and narrative prototyping, students built objects and installations that treated design not as a way to predict the future, but as a lens for exploring alternative worlds.
 
-Special thanks to all the alumni of Possibilistic Design over the years whose curiosity, creativity, and projects brought this course to life.
+Special thanks to all the alumni of Possibilistic Design for their curiosity and creative spirit.
 
 <p style="font-size: 0.72rem; color: #5c5962; margin-top: 1.5rem; margin-bottom: 0;">All rights reserved • Copyright &copy; 2020–2024</p>
